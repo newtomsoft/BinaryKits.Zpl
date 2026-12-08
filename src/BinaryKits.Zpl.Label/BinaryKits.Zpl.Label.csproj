@@ -12,7 +12,7 @@
     <RepositoryUrl>https://github.com/newtomsoft/BinaryKits.Zpl</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageId>BinaryKits.Zpl.Label</PackageId>
+    <PackageId>NewTomSoft.BinaryKits.Zpl.Label</PackageId>
     <PackageIcon>logo_128.png</PackageIcon>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <AssemblyName>BinaryKits.Zpl.Label</AssemblyName>

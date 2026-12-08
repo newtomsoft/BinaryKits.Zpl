@@ -6,4 +6,4 @@ This repository continues development from the original project and is maintaine
 
 The original project and its history are available at [BinaryKits/BinaryKits.Zpl](https://github.com/BinaryKits/BinaryKits.Zpl). Please use this repository's issue tracker and pull requests for support and contributions to this continuation.
 
-The existing NuGet package IDs are retained for compatibility. Package ownership and publishing permissions are managed separately by NuGet and have not been transferred by this repository.
+Because NuGet ownership of the original package IDs has not transferred, this continuation uses new IDs prefixed with `NewTomSoft.BinaryKits.Zpl.*`. These are separate packages; consumers must update their package references from `BinaryKits.Zpl.*` to the corresponding `NewTomSoft.BinaryKits.Zpl.*` IDs.

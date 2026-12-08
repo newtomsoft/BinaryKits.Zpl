@@ -4,7 +4,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <Description>This package contains the zebra protocol of the Zebra Programming Language. It also supports you with image conversion.</Description>
     <Company>BinaryKits.Zpl Community</Company>
-    <Version>1.0.2</Version>
+    <Version>1.0.3</Version>
     <Authors>BinaryKits.Zpl Community</Authors>
     <PackageReleaseNotes></PackageReleaseNotes>
     <PackageTags>Zebra ZPL ZPL2 Printer Protocol</PackageTags>
@@ -12,7 +12,7 @@
     <RepositoryUrl>https://github.com/newtomsoft/BinaryKits.Zpl</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageId>BinaryKits.Zpl.Protocol</PackageId>
+    <PackageId>NewTomSoft.BinaryKits.Zpl.Protocol</PackageId>
     <PackageIcon>logo_128.png</PackageIcon>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <AssemblyName>BinaryKits.Zpl.Protocol</AssemblyName>

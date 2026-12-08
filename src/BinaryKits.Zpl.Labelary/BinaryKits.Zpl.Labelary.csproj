@@ -4,13 +4,14 @@
     <TargetFramework>net10.0</TargetFramework>
     <Description>This package provides a client for the Labelary API for rendering ZPL data</Description>
     <Company>BinaryKits.Zpl Community</Company>
-    <Version>1.0.3</Version>
+    <Version>1.0.4</Version>
     <Authors>BinaryKits.Zpl Community</Authors>
     <PackageReleaseNotes></PackageReleaseNotes>
     <PackageTags>Zebra ZPL ZPL2 ZPLEmulator ZPLVirtualPrinter ZPLViewer Labelary</PackageTags>
     <PackageProjectUrl>https://github.com/newtomsoft/BinaryKits.Zpl</PackageProjectUrl>
     <RepositoryUrl>https://github.com/newtomsoft/BinaryKits.Zpl</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageId>NewTomSoft.BinaryKits.Zpl.Labelary</PackageId>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>logo_128.png</PackageIcon>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>

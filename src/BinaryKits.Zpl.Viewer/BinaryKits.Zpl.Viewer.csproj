@@ -11,6 +11,7 @@
     <PackageProjectUrl>https://github.com/newtomsoft/BinaryKits.Zpl</PackageProjectUrl>
     <RepositoryUrl>https://github.com/newtomsoft/BinaryKits.Zpl</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageId>NewTomSoft.BinaryKits.Zpl.Viewer</PackageId>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>logo_128.png</PackageIcon>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
