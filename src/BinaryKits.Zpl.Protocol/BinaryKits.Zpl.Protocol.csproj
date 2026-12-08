@@ -3,14 +3,15 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <Description>This package contains the zebra protocol of the Zebra Programming Language. It also supports you with image conversion.</Description>
-    <Company>Binary Kits Pte. Ltd.</Company>
+    <Company>BinaryKits.Zpl Community</Company>
     <Version>1.0.2</Version>
-    <Authors>Binary Kits Pte. Ltd.</Authors>
+    <Authors>BinaryKits.Zpl Community</Authors>
     <PackageReleaseNotes></PackageReleaseNotes>
     <PackageTags>Zebra ZPL ZPL2 Printer Protocol</PackageTags>
-    <PackageProjectUrl>https://github.com/BinaryKits/BinaryKits.Zpl</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/BinaryKits/BinaryKits.Zpl</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/newtomsoft/BinaryKits.Zpl</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/newtomsoft/BinaryKits.Zpl</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageId>BinaryKits.Zpl.Protocol</PackageId>
     <PackageIcon>logo_128.png</PackageIcon>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
@@ -27,7 +28,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="..\..\LICENSE" Pack="true" PackagePath="LICENSE" />
+    <None Include="..\LICENSE" Pack="true" PackagePath="LICENSE" />
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
 
   <ItemGroup>
