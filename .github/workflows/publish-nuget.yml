@@ -30,5 +30,12 @@ jobs:
       - name: Pack
         run: dotnet pack src/BinaryKits.Zpl.sln --configuration Release --no-build --output ./artifacts
 
+      - name: List packages
+        run: ls -la ./artifacts/
+
       - name: Publish to NuGet
-        run: dotnet nuget push ./artifacts/*.nupkg --source https://api.nuget.org/v3/index.json --skip-duplicate
+        run: |
+          for pkg in ./artifacts/NewTomSoft.BinaryKits.Zpl.*.nupkg; do
+            echo "Pushing $pkg"
+            dotnet nuget push "$pkg" --source https://api.nuget.org/v3/index.json --skip-duplicate
+          done
