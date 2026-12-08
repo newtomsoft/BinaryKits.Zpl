@@ -1,0 +1,48 @@
+name: Publish NuGet packages
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restore solution
+        run: dotnet restore BinaryKits.Zpl.sln
+
+      - name: Test solution
+        run: dotnet test BinaryKits.Zpl.sln --configuration Release --no-restore
+
+      - name: Pack NuGet packages
+        run: |
+          dotnet pack BinaryKits.Zpl.Label/BinaryKits.Zpl.Label.csproj --configuration Release --no-restore --output artifacts
+          dotnet pack BinaryKits.Zpl.Labelary/BinaryKits.Zpl.Labelary.csproj --configuration Release --no-restore --output artifacts
+          dotnet pack BinaryKits.Zpl.Protocol/BinaryKits.Zpl.Protocol.csproj --configuration Release --no-restore --output artifacts
+          dotnet pack BinaryKits.Zpl.Viewer/BinaryKits.Zpl.Viewer.csproj --configuration Release --no-restore --output artifacts
+
+      - name: Authenticate to NuGet with Trusted Publishing
+        uses: NuGet/login@v1
+        id: nuget-login
+        with:
+          user: ${{ vars.NUGET_USER }}
+
+      - name: Push packages
+        run: |
+          for package in artifacts/*.nupkg; do
+            dotnet nuget push "$package" \
+              --api-key "${{ steps.nuget-login.outputs.NUGET_API_KEY }}" \
+              --source https://api.nuget.org/v3/index.json
+          done
